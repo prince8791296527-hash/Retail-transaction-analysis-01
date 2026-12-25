@@ -1,1 +1,2 @@
-# Retail-transaction-analysis-01
+# Retail-Transaction-Analysis
+Data Analysis Project using Python
